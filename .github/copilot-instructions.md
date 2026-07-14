@@ -12,6 +12,7 @@
 - Explicar primero qué se va a hacer antes de modificar archivos.
 - Preferir cambios pequeños y progresivos en lugar de cambios grandes y ambiguos.
 - Mantener el código legible, bien nombrado y modular.
+- Cada bloque de código debe ir documentado con comentarios cuando ayude a comprender su propósito.
 - No introducir dependencias innecesarias si no son justificadas.
 - Si una mejora puede hacerse de forma sencilla, preferirla antes que añadir complejidad innecesaria.
 
@@ -38,6 +39,17 @@
 ## Documentación
 - Cada ajuste importante debe registrarse en `README.md` con la fecha y un detalle claro del cambio.
 - Los cambios deben documentarse en formato de historial cronológico.
+
+## Flujo de trabajo recomendado
+1. Definir el objetivo del cambio y explicarlo brevemente.
+2. Implementar la mejora en una rama `feature/...`.
+3. Verificar que el proyecto siga funcionando con una ejecución real.
+4. Registrar el ajuste en `README.md` con la fecha y el detalle del cambio.
+5. Pedir confirmación antes de crear el commit o hacer push.
+
+## Plantilla para cambios
+- Commit: `feat: <descripción breve>`
+- Entrada en README: `- <YYYY-MM-DD>: <detalle del ajuste>`
 
 ## Estilo de colaboración
 - Mostrar el plan antes de implementar cambios importantes.

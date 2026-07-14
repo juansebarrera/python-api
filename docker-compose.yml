@@ -1,0 +1,10 @@
+services:
+  python-api:
+    build: .
+    container_name: python-api
+    image: python-api:latest
+    environment:
+      API_URL: https://jsonplaceholder.typicode.com/posts/1
+    volumes:
+      - .:/app
+      - ./data:/app/data
